@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>《定位》阅读地图</title>
+    <meta
+      name="description"
+      content="把《定位》整理成一张可纵向读完的中文阅读地图：核心命题、知识框架、章节分组、六步操作链、案例时间线与阅读路线。"
+    />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <div class="paper paper-a" aria-hidden="true"></div>
+    <div class="paper paper-b" aria-hidden="true"></div>
+    <div class="paper paper-c" aria-hidden="true"></div>
+
+    <header class="hero reveal" id="top">
+      <div class="hero-main panel">
+        <p class="eyebrow">营销经典阅读地图</p>
+        <h1 class="hero-title">
+          《定位》
+          <span>不是把信息喊得更响，而是在心智里先占一个词</span>
+        </h1>
+        <p class="hero-summary">
+          这本书真正改变的不是广告文案，而是营销问题的提问方式。
+          它要求你先看顾客心智里已经有什么、还缺什么、谁在前面、你该在哪一层阶梯站稳，
+          然后才谈产品、传播和预算。
+        </p>
+
+        <div class="hero-actions">
+          <a href="#overview" class="button button-primary">先看全书骨架</a>
+          <a href="#routes" class="button button-secondary">选择阅读路线</a>
+        </div>
+
+        <div class="metric-grid">
+          <article class="metric-card">
+            <span>章节总数</span>
+            <strong>22</strong>
+            <p>从信息过载讲到公司、国家、个人与职业定位。</p>
+          </article>
+          <article class="metric-card">
+            <span>核心模块</span>
+            <strong>5</strong>
+            <p>前提重置、抢占入口、竞争打法、命名边界、应用落地。</p>
+          </article>
+          <article class="metric-card">
+            <span>行动框架</span>
+            <strong>6</strong>
+            <p>书末六步曲可直接转成定位决策流程。</p>
+          </article>
+          <article class="metric-card">
+            <span>一句话主张</span>
+            <strong>1</strong>
+            <p>营销的战场不在货架上，而在潜在顾客的心智里。</p>
+          </article>
+        </div>
+      </div>
+
+      <aside class="hero-side">
+        <section class="cover-card panel">
+          <div class="cover-art" aria-label="《定位》图形化封面">
+            <p class="cover-kicker">Positioning</p>
+            <h2 class="cover-title">定位</h2>
+            <p class="cover-line">传播过度 / 心智阶梯 / 品类空位</p>
+            <div class="cover-stair">
+              <span></span>
+              <span></span>
+              <span></span>
+              <span></span>
+            </div>
+            <div class="cover-ring"></div>
+          </div>
+
+          <div class="cover-note">
+            <p class="eyebrow">一句话结论</p>
+            <p>定位的任务不是证明你更好，而是让顾客先知道你到底是哪一个。</p>
+          </div>
+        </section>
+
+        <section class="thesis-card panel">
+          <p class="eyebrow">阅读定位</p>
+          <h2>把它当作认知战略书来读</h2>
+          <p>
+            目录表面上在讲广告、命名和案例，底层其实在反复强调三个动作：
+            简化、取舍、占位。
+          </p>
+        </section>
+      </aside>
+    </header>
+
+    <nav class="nav reveal" aria-label="页面导航">
+      <a href="#overview">总览</a>
+      <a href="#map">知识地图</a>
+      <a href="#parts">章节分组</a>
+      <a href="#algorithm">六步操作链</a>
+      <a href="#timeline">时间线</a>
+      <a href="#quotes">关键句</a>
+      <a href="#debate">争议与边界</a>
+      <a href="#methods">方法卡</a>
+      <a href="#routes">阅读路线</a>
+    </nav>
+
+    <main class="page">
+      <section class="section reveal" id="overview">
+        <div class="section-head">
+          <p class="eyebrow">总览</p>
+          <h2>整本书最值得先抓住的五个模块</h2>
+          <p>它不是线性教科书，更像一套从认知前提到组织动作的递进式框架。</p>
+        </div>
+        <div class="overview-grid" id="overviewGrid"></div>
+      </section>
+
+      <section class="section reveal" id="map">
+        <div class="section-head">
+          <p class="eyebrow">知识地图</p>
+          <h2>把概念、战术和组织动作放到同一张图里</h2>
+          <p>左边看这本书到底在处理哪些营销问题，右边看它实际使用的思维工具。</p>
+        </div>
+
+        <div class="map-layout">
+          <div class="panel map-panel">
+            <div class="subhead">
+              <h3>五个核心域</h3>
+              <p>这是全书反复出现的“问题空间”。</p>
+            </div>
+            <div class="domain-list" id="domainList"></div>
+          </div>
+
+          <div class="panel map-panel">
+            <div class="subhead">
+              <h3>八个思维工具</h3>
+              <p>不是所有章节都在讲广告，很多章节其实是在教判断顺序。</p>
+            </div>
+            <div class="tool-grid" id="toolGrid"></div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section reveal" id="parts">
+        <div class="section-head">
+          <p class="eyebrow">章节分组</p>
+          <h2>不要照目录硬啃，按任务模块读</h2>
+          <p>左边切换模块，右边看这一组章节到底负责解决什么问题。</p>
+        </div>
+
+        <div class="parts-layout">
+          <div class="part-tabs" id="partTabs" role="tablist" aria-label="章节分组"></div>
+          <div class="part-detail panel" id="partDetail"></div>
+        </div>
+      </section>
+
+      <section class="section reveal" id="algorithm">
+        <div class="section-head">
+          <p class="eyebrow">六步操作链</p>
+          <h2>把书尾六步曲和前文逻辑折成一套可执行顺序</h2>
+          <p>如果你读这本书是为了落策略，这一段最值得反复看。</p>
+        </div>
+
+        <div class="algorithm-layout">
+          <div class="algorithm-steps" id="algorithmSteps"></div>
+          <div class="algorithm-notes">
+            <article class="panel aside-card">
+              <p class="eyebrow">最大反直觉</p>
+              <h3>先问心智里有什么，再问自己想说什么</h3>
+              <p>定位是逆向思维，不从品牌内部愿望出发，而从顾客脑中已有认知出发。</p>
+            </article>
+            <article class="panel aside-card">
+              <p class="eyebrow">最大误区</p>
+              <h3>把“更好”错当成“更容易进入”</h3>
+              <p>对跟随者而言，产品更好并不自动带来心智入口，速度、差异和命名往往更重要。</p>
+            </article>
+            <article class="panel aside-card">
+              <p class="eyebrow">真正约束</p>
+              <h3>定位不是一句口号，而是预算和取舍</h3>
+              <p>没有持续投入、没有放弃多余延伸，定位最后只会沦为传播文案。</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section reveal" id="timeline">
+        <div class="section-head">
+          <p class="eyebrow">时间线</p>
+          <h2>这本书里的关键时间，不只是出版史</h2>
+          <p>它同时记录了定位观念如何从广告概念扩展为战略与组织语言。</p>
+        </div>
+        <div class="timeline-list" id="timelineList"></div>
+      </section>
+
+      <section class="section reveal" id="quotes">
+        <div class="section-head">
+          <p class="eyebrow">关键句</p>
+          <h2>几句话就能暴露这本书的锋利程度</h2>
+          <p>它们不是漂亮金句，而是作者的判断底线。</p>
+        </div>
+        <div class="quote-grid" id="quoteGrid"></div>
+      </section>
+
+      <section class="section reveal" id="debate">
+        <div class="section-head">
+          <p class="eyebrow">争议与边界</p>
+          <h2>今天再读，哪些地方最值得带着保留看</h2>
+          <p>这些不是为了反驳本书，而是为了更清楚地知道它适用到哪里、停在哪里。</p>
+        </div>
+        <div class="debate-grid" id="debateGrid"></div>
+      </section>
+
+      <section class="section reveal" id="methods">
+        <div class="section-head">
+          <p class="eyebrow">方法卡</p>
+          <h2>把高频原则压缩成一套可翻阅的定位卡片</h2>
+          <p>点击类别会在原地切换，不需要横向拖动。</p>
+        </div>
+
+        <div class="panel method-shell">
+          <div class="method-filter" id="methodFilter" aria-label="方法分类"></div>
+          <div class="method-grid" id="methodGrid"></div>
+        </div>
+      </section>
+
+      <section class="section reveal" id="routes">
+        <div class="section-head">
+          <p class="eyebrow">阅读路线</p>
+          <h2>四种读法，不必每个人都从第一页开始</h2>
+          <p>根据你的角色切换阅读顺序，能更快拿到这本书的实际价值。</p>
+        </div>
+        <div class="route-grid" id="routeGrid"></div>
+      </section>
+    </main>
+
+    <footer class="footer reveal">
+      <p>内容依据用户提供的 EPUB 提炼整理，页面为独立单页阅读地图。</p>
+      <a href="#top">回到顶部</a>
+    </footer>
+
+    <script type="module" src="./app.js"></script>
+  </body>
+</html>
